@@ -8,8 +8,16 @@
 #define ARQ_CLIENTES    "./arquivos/clientes.bin"
 #define ARQ_VENDAS      "./arquivos/vendas.bin"
 
-#define PEIXES_CSV      "./arquivos/lista_peixes.csv"
-#define PEIXES_TXT      "./arquivos/lista_peixes.txt"
-#define PEIXES_HTML     "./arquivos/lista_peixes.html"
+#define PEIXES_CSV      "./relatorios/lista_peixes.csv"
+#define PEIXES_TXT      "./relatorios/lista_peixes.txt"
+#define PEIXES_HTML     "./relatorios/lista_peixes.html"
+
+#define CLIENTES_CSV    "./relatorios/lista_clientes.csv"
+#define CLIENTES_TXT    "./relatorios/lista_clientes.txt"
+#define CLIENTES_HTML   "./relatorios/lista_clientes.html"
+
+#define VENDAS_CSV      "./relatorios/lista_vendas.csv"
+#define VENDAS_TXT      "./relatorios/lista_vendas.txt"
+#define VENDAS_HTML     "./relatorios/lista_vendas.html"
 
 #endif

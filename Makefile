@@ -5,13 +5,14 @@ INCLUDE = ./include/
 OBJETOS = ./objs/
 EXECUTAVEL = peixonautasystem
 
-all: $(SRC)main.c menus.o listas.o utils.o arquivos.o relatorios.o
+all: $(SRC)main.c menus.o listas.o utils.o arquivos.o relatorios.o consultas.o
 	$(GCC) $(SRC)main.c \
 	$(OBJETOS)menus.o \
 	$(OBJETOS)listas.o \
 	$(OBJETOS)utils.o \
 	$(OBJETOS)arquivos.o \
 	$(OBJETOS)relatorios.o \
+	$(OBJETOS)consultas.o \
 	-o $(EXECUTAVEL)
 
 menus.o: $(SRC)menus.c $(INCLUDE)menus.h
@@ -28,6 +29,10 @@ arquivos.o: $(SRC)arquivos.c $(INCLUDE)arquivos.h
 
 relatorios.o: $(SRC)relatorios.c $(INCLUDE)relatorios.h
 	$(GCC) -c $(SRC)relatorios.c -o $(OBJETOS)relatorios.o
+
+consultas.o: $(SRC)consultas.c $(INCLUDE)consultas.h
+	$(GCC) -c $(SRC)consultas.c -o $(OBJETOS)consultas.o
+
 
 remover:
 	$(LIMPAR) $(OBJETOS)*

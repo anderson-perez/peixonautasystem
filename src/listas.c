@@ -118,6 +118,7 @@ void inserir_no_lista_peixe(controle_lista_peixes_t *controle, no_peixe_t *no_pe
     }
     else {
         controle->ultimo->prox = no_peixe;
+        controle->ultimo = no_peixe;
     }
 }
 
@@ -128,6 +129,7 @@ void inserir_no_lista_cliente(controle_lista_clientes_t *controle, no_cliente_t 
     }
     else {
         controle->ultimo->prox = no_cliente;
+        controle->ultimo = no_cliente;
     }
 
 }
@@ -139,6 +141,7 @@ void inserir_no_lista_venda(controle_lista_vendas_t *controle, no_venda_t *no_ve
     }
     else {
         controle->ultimo->prox = no_venda;
+        controle->ultimo = no_venda;
     }
 
 }

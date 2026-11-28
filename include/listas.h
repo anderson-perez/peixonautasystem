@@ -22,8 +22,4 @@ void inserir_no_lista_peixe(controle_lista_peixes_t *controle, no_peixe_t *no_pe
 void inserir_no_lista_cliente(controle_lista_clientes_t *controle, no_cliente_t *no_cliente);
 void inserir_no_lista_venda(controle_lista_vendas_t *controle, no_venda_t *no_venda);
 
-
-
-
-
 #endif

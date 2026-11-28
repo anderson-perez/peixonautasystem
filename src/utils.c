@@ -3,6 +3,7 @@
 #include <string.h>
 #include <ctype.h>
 #include <stdlib.h>
+#include <stdio.h>
 
 void limpar_tela()
 {
@@ -31,3 +32,8 @@ char *mostrar_status(cliente_t cliente)
     return STATUS_INATIVO;
 }
 
+void mostrar_mensagem(char *mensagem)
+{
+    printf("\n*** %s ***\n", mensagem);
+    getchar();
+}
