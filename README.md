@@ -12,15 +12,15 @@ Este sistema é um exemplo de um projeto completo em linguagem de programação 
 
 > cd peixonautasystem
 
-- Antes de compilar
+- Criar a pasta objs
 
 > mkdir objs
 
-- Compilação
+- Compilar
 
 > make
 
-- Para executar o sistema
+- Executar o sistema
 
 > ./peixonautasystem
 
