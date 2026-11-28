@@ -2,15 +2,34 @@
 
 Este sistema é um exemplo de um projeto completo em linguagem de programação C.
 
+## Procedimentos para clonar, compilar e executar o sistema
+
+- Clonar
+
+> git clone https://github.com/anderson-perez/peixonautasystem
+
+- Acessar a pasta do projeto
+
+> cd peixonautasystem
+
+- Antes de compilar
+
+> mkdir objs
+
+- Compilação
+
+> make
+
+- Para executar o sistema
+
+> ./peixonautasystem
+
 ## Estrutura do Projeto
 
 ```text
 
 ├── arquivos
 │   ├── clientes.bin
-│   ├── lista_peixes.csv
-│   ├── lista_peixes.html
-│   ├── lista_peixes.txt
 │   └── peixes.bin
 ├── include
 │   ├── arquivos.h
@@ -22,14 +41,14 @@ Este sistema é um exemplo de um projeto completo em linguagem de programação 
 │   ├── tipos.h
 │   └── utils.h
 ├── Makefile
-├── objs
-│   ├── arquivos.o
-│   ├── listas.o
-│   ├── menus.o
-│   ├── relatorios.o
-│   └── utils.o
 ├── README.md
 ├── relatorios
+│   ├── lista_clientes.csv
+│   ├── lista_clientes.html
+│   ├── lista_clientes.txt
+│   ├── lista_peixes.csv
+│   ├── lista_peixes.html
+│   └── lista_peixes.txt
 └── src
     ├── arquivos.c
     ├── consultas.c
@@ -38,6 +57,7 @@ Este sistema é um exemplo de um projeto completo em linguagem de programação 
     ├── menus.c
     ├── relatorios.c
     └── utils.c
+
 
 ```
 
