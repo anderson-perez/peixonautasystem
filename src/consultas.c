@@ -10,6 +10,16 @@ no_cliente_t *localizar_cliente_por_nome(char *nome, no_cliente_t *lista)
     return NULL;    // Cliente não encontrado
 }
 
+no_cliente_t *localizar_cliente_por_nome_recursiva(char *nome, no_cliente_t *lista)
+{
+    if (lista == NULL) return NULL;
+
+    if (strcmp(nome, lista->cliente.nome) == 0) return lista;
+
+    return localizar_cliente_por_nome_recursiva(nome, lista->prox);
+
+}
+
 no_cliente_t *verificar_cliente(no_cliente_t *lista, uint8_t id_cliente)
 {
     while (lista) {

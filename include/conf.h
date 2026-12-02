@@ -1,6 +1,8 @@
 #ifndef CONF_H
 #define CONF_H
 
+#include "tipos.h"
+
 #define STATUS_ATIVO    "ATIVO"
 #define STATUS_INATIVO  "INATIVO"
 
@@ -19,5 +21,7 @@
 #define VENDAS_CSV      "./relatorios/lista_vendas.csv"
 #define VENDAS_TXT      "./relatorios/lista_vendas.txt"
 #define VENDAS_HTML     "./relatorios/lista_vendas.html"
+
+#define LOCALIZAR_RECURSIVA ON
 
 #endif

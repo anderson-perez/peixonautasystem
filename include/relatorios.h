@@ -13,5 +13,6 @@ void mostrar_dados_venda(venda_t venda, FILE *fp);
 void listar_peixes(no_peixe_t *lista);
 void listar_clientes(no_cliente_t *lista);
 void listar_vendas(no_venda_t *lista);
+void listar_vendas_por_cliente(no_venda_t *lista, uint8_t id_cliente);
 
 #endif

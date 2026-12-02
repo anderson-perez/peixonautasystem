@@ -6,6 +6,9 @@
 
 #define T_STR   100
 
+#define ON      1
+#define OFF     0
+
 typedef char string[T_STR];
 
 

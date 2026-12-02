@@ -51,3 +51,12 @@ void listar_vendas(no_venda_t *lista)
         mostrar_dados_venda(lista->venda, stdout);
     }
 }
+
+void listar_vendas_por_cliente(no_venda_t *lista, uint8_t id_cliente)
+{
+    for (lista; lista != NULL; lista = lista->prox) {
+        if (lista->venda.id_cliente == id_cliente) {
+            mostrar_dados_venda(lista->venda, stdout);
+        }
+    }    
+}
